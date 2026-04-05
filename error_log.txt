@@ -1,0 +1,2 @@
+Attempted division by zero
+Invalid number entered
